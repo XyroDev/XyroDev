@@ -63,11 +63,12 @@ I'm a developer and designer who builds complete experiences — from the code u
 ### GitHub Stats
 
 <a href="https://github.com/XyroDev">
-  <img align="left" alt="Xyro's GitHub stats" height="165px" src="https://github-readme-stats.vercel.app/api?username=XyroDev&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&theme=transparent" />
-  <img alt="Most used languages" height="165px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=XyroDev&layout=compact&hide_border=true&langs_count=8&theme=transparent" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=XyroDev&theme=github_dark">
+    <img alt="Xyro's GitHub profile summary" width="700px" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=XyroDev&theme=github">
+  </picture>
 </a>
 
-<br/>
 <br/>
 
 ### Selected Work
@@ -81,7 +82,8 @@ I'm a developer and designer who builds complete experiences — from the code u
 
 ### Tools & Open Source
 
-- **[ragekit](RAGEKIT.DEV)** — An all in one GTA and FiveM Toolkit!
+- **[ragekit](https://ragekit.dev)** — an all-in-one GTA and FiveM toolkit
+
 <br/>
 
 <img src="https://komarev.com/ghpvc/?username=XyroDev&style=flat-square&color=5865F2" alt="profile views"/>
